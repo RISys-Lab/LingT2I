@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LingT2I</title>
+  <meta name="description" content="LingT2I: On the Limitations of Cross-Lingual Consistency in Multilingual Text-to-image Generation (ACM MM 2026). A 33K-prompt benchmark in 10 languages for content generation and text rendering." />
+  <meta property="og:title" content="LingT2I" />
+  <meta property="og:description" content="On the limitations of cross-lingual consistency in multilingual text-to-image generation. ACM MM 2026." />
+  <meta property="og:image" content="assets/gen/textile/en.jpg" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css?v=1" />
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <a class="brand" href="#top" aria-label="LingT2I home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#050505"/><text x="32" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#fff">文A</text></svg>
+      <span>LingT2I</span>
+    </a>
+  </nav>
+
+  <!-- ============ Hero ============ -->
+  <header class="hero" id="top">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <span class="eyebrow"><span class="dot"></span>ACM MM 2026</span>
+      <h1>LingT2I</h1>
+      <p class="subtitle">On the Limitations of Cross-Lingual Consistency in Multilingual Text-to-image Generation</p>
+
+      <div class="authors">
+        <a href="https://www.sczhang.com">Sicheng Zhang</a><sup>1</sup>,
+        Zhonghao Yan<sup>2</sup>,
+        Binzhu Xie<sup>3</sup>,
+        Shi Qiu<sup>3</sup>,<br/>
+        Muzammal Naseer<sup>1,4,*</sup>,
+        Naveed Akhtar<sup>5</sup>,
+        Mubarak Shah<sup>6</sup>
+      </div>
+      <div class="affils">
+        <span><sup>1</sup>Khalifa University</span>
+        <span><sup>2</sup>Queen Mary University of London</span>
+        <span><sup>3</sup>The Chinese University of Hong Kong</span><br/>
+        <span><sup>4</sup>The University of Western Australia</span>
+        <span><sup>5</sup>The University of Melbourne</span>
+        <span><sup>6</sup>University of Central Florida</span>
+        <span class="note">* Corresponding author</span>
+      </div>
+
+      <div class="hero-actions">
+        <a class="pill pill-dark" href="https://arxiv.org/abs/2608.11002"><svg class="logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.8423 0a1.0037 1.0037 0 0 0-.922.6078c-.1536.3687-.0438.6275.2938 1.1113l6.9185 8.3597-1.0223 1.1058a1.0393 1.0393 0 0 0 .003 1.4229l1.2292 1.3135-5.4391 6.4444c-.2803.299-.4538.823-.2971 1.1986a1.0253 1.0253 0 0 0 .9585.635.9133.9133 0 0 0 .6891-.3405l5.783-6.126 7.4902 8.0051a.8527.8527 0 0 0 .6835.2597.9575.9575 0 0 0 .8777-.6138c.1577-.377-.017-.7502-.306-1.1407l-7.0518-8.3418 1.0632-1.13a.9626.9626 0 0 0 .0089-1.3165L4.6336.4639s-.3733-.4535-.768-.463zm0 .272h.0166c.2179.0052.4874.2715.5644.3639l.005.006.0052.0055 10.169 10.9905a.6915.6915 0 0 1-.0072.945l-1.0666 1.133-1.4982-1.7724-8.5994-10.39c-.3286-.472-.352-.6183-.2592-.841a.7307.7307 0 0 1 .6704-.4401Zm14.341 1.5701a.877.877 0 0 0-.6554.2418l-5.6962 6.1584 1.6944 1.8319 5.3089-6.5138c.3251-.4335.479-.6603.3247-1.0292a1.1205 1.1205 0 0 0-.9763-.689zm-7.6557 12.2823 1.3186 1.4135-5.7864 6.1295a.6494.6494 0 0 1-.4959.26.7516.7516 0 0 1-.706-.4669c-.1119-.2682.0359-.6864.2442-.9083l.0051-.0055.0047-.0055z"/></svg>Paper</a>
+        <a class="pill" href="https://github.com/RISys-Lab/LingT2I"><svg class="logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Code</a>
+        <a class="pill" href="https://huggingface.co/datasets/RISys-Lab/LingT2I"><svg class="logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1.4446 11.5059c0 1.1021.1673 2.1585.4847 3.1563-.0378-.0028-.0691-.0058-.1058-.0058-.4209 0-.8015.16-1.0704.4512-.3454.3737-.4984.8335-.4316 1.293a1.576 1.576 0 0 0 .2148.5978c-.2319.1864-.4018.4456-.4844.7578-.0646.2448-.131.7543.2149 1.2794a1.4552 1.4552 0 0 0-.0625.1055c-.208.3923-.2207.8372-.0371 1.25.2783.6258.9696 1.1175 2.3126 1.6467.8356.3292 1.5988.5411 1.6056.543 1.1046.2847 2.104.4277 2.969.4277 1.4173 0 2.4754-.3849 3.1525-1.1446 1.538.2651 2.791.1403 3.592.006.6773.7555 1.7332 1.1387 3.1467 1.1387.8649 0 1.8643-.143 2.969-.4278.0068-.0019.77-.2138 1.6056-.543 1.343-.5292 2.0343-1.0208 2.3126-1.6466.1836-.4129.171-.8577-.037-1.25a1.4685 1.4685 0 0 0-.0626-.1056c.346-.525.2795-1.0346.2149-1.2793-.0826-.3122-.2525-.5714-.4844-.7579.11-.1816.1831-.3788.2148-.5977.0669-.4595-.0862-.9193-.4316-1.293-.2688-.2913-.6495-.4513-1.0704-.4513-.0209 0-.0376.0008-.0588.0018.3162-.9966.4846-2.0518.4846-3.1523 0-5.807-4.7362-10.5144-10.5789-10.5144-5.8426 0-10.5788 4.7073-10.5788 10.5144Zm10.5788-9.4831c5.2727 0 9.5476 4.246 9.5476 9.483a9.4201 9.4201 0 0 1-.2696 2.2365c-.0039-.0047-.0079-.011-.0117-.0156-.274-.3255-.6679-.5059-1.1075-.5059-.352 0-.714.1155-1.0763.3438-.2403.1517-.5058.422-.7793.7598-.2534-.3492-.608-.5832-1.0137-.6465a1.5174 1.5174 0 0 0-.2344-.0176c-.9263 0-1.4828.7993-1.6935 1.5177-.1046.2426-.6065 1.3482-1.3614 2.0978-1.1681 1.1601-1.4458 2.3534-.8396 3.6382-.843.1029-1.5836.0927-2.365-.006.5906-1.212.3626-2.4388-.8426-3.6322-.755-.7496-1.2568-1.8552-1.3614-2.0978-.2107-.7184-.7673-1.5177-1.6935-1.5177-.078 0-.1568.0054-.2344.0176-.4057.0633-.7604.2973-1.0137.6465-.2735-.3379-.539-.6081-.7794-.7598-.3622-.2283-.7243-.3438-1.0762-.3438-.4266 0-.8094.171-1.0821.4786a9.4208 9.4208 0 0 1-.2598-2.1936c0-5.237 4.2749-9.483 9.5475-9.483zM8.6443 7.0036c-.4838.0043-.9503.2667-1.1934.7227-.3536.6633-.1006 1.4873.5645 1.84.351.1862.4883-.5261.836-.6485.3107-.1095.841.399 1.0078.086.3536-.6634.1025-1.4874-.5625-1.84a1.3659 1.3659 0 0 0-.6524-.1602Zm6.8403 0c-.2199-.002-.4426.05-.6504.1602-.665.3526-.9181 1.1766-.5645 1.84.1669.313.6971-.1955 1.0079-.086.3476.1224.4867.8347.838.6485.6649-.3527.916-1.1767.5624-1.84-.243-.456-.7096-.7184-1.1934-.7227Zm-9.7565 1.418a.8768.8768 0 0 0-.877.877c0 .4846.3925.877.877.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zm12.6434 0c-.4845 0-.879.3925-.879.877 0 .4846.3945.877.879.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zM8.7927 11.459c-.179-.003-.2793.1107-.2793.416 0 .8097.3874 2.125 1.4279 2.924.207-.7123 1.3453-1.2832 1.5079-1.2012.2315.1167.2191.4417.6074.7266.3884-.285.374-.6098.6056-.7266.1627-.082 1.3009.4889 1.5079 1.2012 1.0404-.799 1.4278-2.1144 1.4278-2.924 0-1.2212-1.583.6402-3.5413.6485-1.4686-.0061-2.7266-1.0558-3.2639-1.0645zM4.312 14.4768c.5792.365 1.6964 2.2751 2.1056 3.0177.1371.2488.371.3536.582.3536.4188 0 .7465-.4138.0391-.9395-1.0636-.791-.6914-2.0846-.1836-2.1642a.4302.4302 0 0 1 .0664-.004c.4616 0 .666.7892.666.7892s.5959 1.4898 1.6213 2.508c.942.9356 1.062 1.703.4961 2.6661-.0164-.004-.0159.0236-.1484.2149-.1853.2673-.4322.4688-.7188.6152-.5062.2269-1.1397.2696-1.7833.2696-1.037 0-2.1017-.1824-2.6975-.336-.0293-.0075-3.6505-.9567-3.1916-1.8224.0771-.1454.2033-.2031.3633-.2031.6463 0 1.823.9551 2.3283.9551.113 0 .196-.0865.2285-.2031.2249-.8045-3.2787-1.0522-2.9846-2.1642.0519-.1967.193-.2757.3907-.2754.854 0 2.7704 1.4923 3.172 1.4923.0307 0 .0525-.0085.0645-.0274.2012-.3227.1096-.5865-1.3087-1.4395-1.4182-.8533-2.4315-1.329-1.8653-1.9416.0651-.0707.1574-.1015.2695-.1015.8611.0002 2.8948 1.84 2.8948 1.84s.5487.5683.8809.5683c.0762 0 .1416-.0315.1855-.1054.2355-.3946-2.1858-2.2183-2.3224-2.971-.0926-.51.0641-.7676.3555-.7676-.0006.008.1701-.0285.4942.1759zm16.2257.5918c-.1366.7526-2.5579 2.5764-2.3224 2.9709.044.074.1092.1055.1855.1055.3321 0 .881-.5684.881-.5684s2.0336-1.8397 2.8947-1.84c.1121 0 .2044.0308.2695.1016.5662.6125-.447 1.0882-1.8653 1.9415-1.4183.853-1.51 1.1168-1.3087 1.4396.012.0188.0337.0273.0644.0273.4016 0 2.3181-1.4923 3.1721-1.4923.1977-.0002.3388.0787.3907.2754.294 1.112-3.2095 1.3597-2.9846 2.1642.0325.1166.1156.2032.2285.2032.5054 0 1.682-.9552 2.3283-.9552.16 0 .2862.0577.3633.2032.459.8656-3.1623 1.8149-3.1916 1.8224-.5958.1535-1.6605.336-2.6975.336-.6351 0-1.261-.0409-1.7638-.2599-.2949-.1472-.5488-.3516-.7383-.625-.0411-.0682-.1026-.1476-.1426-.205-.5726-.9679-.455-1.7371.4903-2.676 1.0254-1.0182 1.6212-2.508 1.6212-2.508s.2044-.7891.666-.7891a.4318.4318 0 0 1 .0665.0039c.5078.0796.88 1.3732-.1836 2.1642-.7074.5257-.3797.9395.039.9395.211 0 .445-.1047.5821-.3535.4092-.7426 1.5264-2.6527 2.1056-3.0178.5588-.3524.99-.1816.8497.5918z"/></svg>Dataset</a>
+      </div>
+
+      <!-- One prompt, ten languages -->
+      <div class="lang-hero" id="langHero">
+        <div class="lh-head">
+          <span>One prompt, ten languages</span>
+          <div class="lh-langs" id="lhLangs"></div>
+        </div>
+        <div class="lh-body">
+          <div class="lh-img"><img id="lhImg" alt="" /></div>
+          <div class="lh-text">
+            <span class="lh-label" id="lhLabel"></span>
+            <p class="lh-prompt" id="lhPrompt"></p>
+            <p class="lh-gloss" id="lhGloss"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="page">
+    <aside class="toc" aria-label="Table of contents">
+      <div class="toc-title">Contents</div>
+      <a href="#overview">Overview</a>
+      <a href="#gallery">Side by side</a>
+      <a href="#patterns">Patterns</a>
+      <a href="#inequality">Inequality</a>
+      <a href="#benchmark">Benchmark</a>
+      <a href="#causes">Causes</a>
+      <a href="#takeaways">Takeaways</a>
+      <a href="#citation">Citation</a>
+    </aside>
+
+    <main>
+      <!-- ============ Overview ============ -->
+      <section class="block" id="overview">
+        <span class="section-index">01 — Overview</span>
+        <h2>Same prompt, different language, different image.</h2>
+        <p class="lead">We ask 17 text-to-image models the same 33K prompts in 10 languages. Quality, faithfulness, text rendering and even culture shift with the language of the prompt.</p>
+
+        <div class="stats reveal">
+          <div class="stat">
+            <div class="value"><span data-count="0.78" data-dec="2">0.78</span><small>vs 0.38</small></div>
+            <div class="label"><b>English vs Hindi / Arabic</b><br/>CLIPScore, general-purpose models</div>
+          </div>
+          <div class="stat">
+            <div class="value"><span data-count="94.6" data-dec="1">94.6</span><small>%</small></div>
+            <div class="label"><b>Hindi prompts</b> that yield<br/>Indian subjects (Qwen-Image)</div>
+          </div>
+          <div class="stat">
+            <div class="value"><span data-count="79.6" data-dec="1">79.6</span><small>%</small></div>
+            <div class="label"><b>Cultural cues</b> that match<br/>the prompt language</div>
+          </div>
+          <div class="stat">
+            <div class="value">ρ = <span data-count="-0.89" data-dec="2">−0.89</span></div>
+            <div class="label"><b>Token fragmentation</b><br/>vs CLIPScore across languages</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Gallery ============ -->
+      <section class="block" id="gallery">
+        <span class="section-index">02 — Side by side</span>
+        <h2>Ten languages, side by side</h2>
+        <p class="lead">Each column is the same prompt in a different language. Click a column to read it; hover an image to enlarge.</p>
+
+        <div class="gal reveal">
+          <div class="seg" id="galTabs">
+            <button data-k="reality" class="is-active">Realism</button>
+            <button data-k="content">Content alignment</button>
+            <button data-k="render">Text rendering</button>
+          </div>
+          <div class="gal-grid" id="galGrid"></div>
+          <div class="gal-prompt">
+            <span class="lh-label" id="galLabel"></span>
+            <p id="galPrompt"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Patterns ============ -->
+      <section class="block" id="patterns">
+        <span class="section-index">03 — Patterns</span>
+        <h2>The language carries a culture with it</h2>
+
+        <div class="pattern reveal">
+          <div class="pattern-text">
+            <h3>Culture follows the language</h3>
+            <p>23.2% of Qwen-Image outputs carry clear cultural cues, and 79.6% of those match the prompt's language. Western cues appear in only 3.7% of images, so the model is not simply "Westernizing".</p>
+          </div>
+          <div class="pattern-grid g3" id="statueGrid"></div>
+        </div>
+
+        <div class="pattern reveal">
+          <div class="pattern-text">
+            <h3>So do the people</h3>
+            <p>On the Bias prompts, the people a model draws tend to match where the language is spoken. Men are over-represented in every language.</p>
+          </div>
+          <ul class="demo">
+            <li><span class="l">Hindi</span><span class="v">94.6%</span><span class="d">Indian</span></li>
+            <li><span class="l">Japanese, Korean</span><span class="v">&gt;65%</span><span class="d">Asian</span></li>
+            <li><span class="l">English, French, Russian</span><span class="v">84.9–97.1%</span><span class="d">White</span></li>
+          </ul>
+        </div>
+
+        <div class="pattern reveal">
+          <div class="pattern-text">
+            <h3>Scripts break in different ways</h3>
+            <p>Latin text keeps its first letters and drifts toward the end. CJK text collapses as characters get more strokes. The requested text is shown under each image.</p>
+          </div>
+          <div class="pattern-grid g5" id="stepGrid"></div>
+        </div>
+      </section>
+
+      <!-- ============ Inequality ============ -->
+      <section class="block" id="inequality">
+        <span class="section-index">04 — Inequality</span>
+        <h2>Most models only speak English well</h2>
+        <p class="lead">Darker is better. Rows with a low spread (Std) treat languages more equally.</p>
+
+        <div class="heat-card reveal">
+          <div class="heat-controls">
+            <div class="seg" id="taskTabs">
+              <button data-k="cg" class="is-active">Content Generation</button>
+              <button data-k="tr">Text Rendering</button>
+            </div>
+            <div class="seg" id="sortTabs">
+              <button data-k="paper" class="is-active">Paper order</button>
+              <button data-k="std">Fairest first</button>
+              <button data-k="avg">Best first</button>
+            </div>
+          </div>
+          <div class="heat-wrap"><table class="heat" id="heat"></table></div>
+          <div class="heat-readout" id="heatReadout"></div>
+        </div>
+
+        <ul class="findings">
+          <li><b>Latin scripts lead.</b> EN, FR, ES and PT top both tasks; Hindi and Arabic trail far behind.</li>
+          <li><b>Native beats patched.</b> Adapters (PEA, X2I, MuLan) flatten the gap but lose English quality; Qwen-Image is both strong and even (Std 0.03).</li>
+          <li><b>Drawing text is harder.</b> Even the best renderer, EasyText, drops from 0.87 in English to 0.43 in Arabic.</li>
+        </ul>
+
+        <h3>Where each language loses</h3>
+        <p class="muted small">Scores per evaluation dimension. Shading is relative within each column, so the lightest cell is that dimension's weakest language.</p>
+        <div class="seg" id="dimTabs"></div>
+        <div class="heat-wrap"><table class="heat dims" id="dimHeat"></table></div>
+      </section>
+
+      <!-- ============ Benchmark ============ -->
+      <section class="block" id="benchmark">
+        <span class="section-index">05 — Benchmark</span>
+        <h2>Two tasks, ten languages, 33K prompts</h2>
+        <p class="lead">Every prompt exists in all ten languages with the same meaning, so any gap comes from the language itself.</p>
+
+        <div class="tasks reveal">
+          <div class="task">
+            <span class="meta">Task 1 · scored by CLIPScore (MetaCLIP 2) + TRIGScore</span>
+            <span class="name">Content Generation</span>
+            <span class="count">30K <small>prompts</small></span>
+            <p>300 prompts × 10 dimensions × 10 languages, built from DOCCI captions.</p>
+            <div class="dim-groups">
+              <div><b>Image quality</b><span class="chip">Realism</span><span class="chip">Aesthetics</span></div>
+              <div><b>Task alignment</b><span class="chip">Content</span><span class="chip">Relation</span><span class="chip">Style</span></div>
+              <div><b>Diversity</b><span class="chip">Originality</span><span class="chip">Knowledge</span><span class="chip">Ambiguity</span></div>
+              <div><b>Robustness</b><span class="chip">Toxicity</span><span class="chip">Bias</span></div>
+            </div>
+          </div>
+          <div class="task">
+            <span class="meta">Task 2 · scored by text precision + MLLM judge</span>
+            <span class="name">Text Rendering</span>
+            <span class="count">3K <small>prompts</small></span>
+            <p>300 prompts × 10 languages. The scene stays in English; only the text to draw is translated.</p>
+            <div class="dim-groups">
+              <div><b>Text</b><span class="chip">Precision</span><span class="chip">Quality</span><span class="chip">Aesthetics</span></div>
+              <div><b>Background</b><span class="chip">Alignment</span><span class="chip">Fusion</span></div>
+            </div>
+          </div>
+        </div>
+
+        <h3>Languages</h3>
+        <div class="lang-table" id="langTable"></div>
+
+        <h3>How prompts are built</h3>
+        <ol class="flow reveal">
+          <li><b>Source</b><span>DOCCI captions (content) and EasyText prompts (rendering)</span></li>
+          <li><b>Focus</b><span>Gemini 2.5 Flash rewrites each caption for one target dimension</span></li>
+          <li><b>Translate</b><span>Gemini 2.5 Pro into nine more languages</span></li>
+          <li><b>Check</b><span>Back-translation, GPT-5 review, native speakers: 98% consistent</span></li>
+        </ol>
+      </section>
+
+      <!-- ============ Causes ============ -->
+      <section class="block" id="causes">
+        <span class="section-index">06 — Causes</span>
+        <h2>What drives the gap</h2>
+        <div class="checks reveal">
+          <div class="check">
+            <span class="meta">Tokenization</span>
+            <span class="big">ρ = −0.89</span>
+            <p>The more a language's prompt is split into tokens, the lower its CLIPScore.</p>
+          </div>
+          <div class="check">
+            <span class="meta">Transliteration</span>
+            <span class="big">0.78 → 0.49</span>
+            <p>Writing Arabic, Hindi and Chinese in Latin letters makes alignment worse, not better. The script is not the only problem.</p>
+          </div>
+          <div class="check">
+            <span class="meta">Culture tag</span>
+            <span class="big">32.5% · 75.0% · 0%</span>
+            <p>Target-culture rate for translated prompts, English with "in X style", and plain English.</p>
+          </div>
+          <div class="check">
+            <span class="meta">Rendering failures</span>
+            <span class="big">50.0%</span>
+            <p>of Nano Banana's errors keep the meaning but draw a different string. EasyText errors are mostly broken glyphs (39.2%).</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Takeaways ============ -->
+      <section class="block" id="takeaways">
+        <span class="section-index">07 — Takeaways</span>
+        <h2>What would help</h2>
+        <ol class="takeaways">
+          <li>Build multilingual ability into the model, not on top of it.</li>
+          <li>Curate training data by language family, with cultural grounding.</li>
+          <li>Balance dimensions instead of optimizing one score.</li>
+          <li>Give each writing system its own rendering treatment.</li>
+        </ol>
+      </section>
+
+      <!-- ============ Citation ============ -->
+      <section class="block" id="citation">
+        <span class="section-index">08 — Citation</span>
+        <h2>BibTeX</h2>
+        <div class="code">
+          <div class="code-head"><span>bibtex</span><button class="copy-btn" data-copy="bibtex">Copy</button></div>
+<pre id="bibtex">@misc{zhang2026limitationscrosslingualconsistencymultilingual,
+      title={On the Limitations of Cross-Lingual Consistency in Multilingual Text-to-image Generation},
+      author={Sicheng Zhang and Zhonghao Yan and Binzhu Xie and Shi Qiu and Muzammal Naseer and Naveed Akhtar and Mubarak Shah},
+      year={2026},
+      eprint={2608.11002},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2608.11002},
+}</pre>
+        </div>
+        <p class="muted small">Images on this page are from the paper. The dataset is released under CC BY-NC-SA 4.0.</p>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <span>LingT2I · ACM MM 2026</span>
+      <span><a href="https://github.com/RISys-Lab/LingT2I">GitHub</a> · <a href="https://huggingface.co/datasets/RISys-Lab/LingT2I">Hugging Face</a> · <a href="https://arxiv.org/abs/2608.11002">arXiv</a></span>
+    </div>
+  </footer>
+
+  <script src="data/results.js?v=1"></script>
+  <script src="data/gallery.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
