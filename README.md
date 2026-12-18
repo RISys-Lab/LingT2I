@@ -9,6 +9,7 @@
 <p>
   <img src="https://img.shields.io/badge/Venue-ACM%20MM%202026-4B5FC1?style=flat-square" alt="Venue: ACM MM 2026">
   <a href="https://arxiv.org/abs/2608.11002"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="Paper: arXiv"></a>
+  <a href="https://risys-lab.github.io/LingT2I/"><img src="https://img.shields.io/badge/Project-Page-2E8B57?style=flat-square&logo=googlechrome&logoColor=white" alt="Project: Page"></a>
   <a href="https://huggingface.co/datasets/RISys-Lab/LingT2I"><img src="https://img.shields.io/badge/Datasets-Hugging%20Face-E08A00?style=flat-square&logo=huggingface&logoColor=white" alt="Datasets: Hugging Face"></a>
   <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-6E7781?style=flat-square" alt="License: CC BY-NC-SA 4.0"></a>
 </p>
