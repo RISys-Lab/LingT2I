@@ -14,6 +14,8 @@
   <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-6E7781?style=flat-square" alt="License: CC BY-NC-SA 4.0"></a>
 </p>
 
+<p><img src="website/assets/divider.svg" alt="" width="100%" height="3"></p>
+
 <p>Sicheng Zhang<sup>1</sup>, Zhonghao Yan<sup>2</sup>, Binzhu Xie<sup>3</sup>, Shi Qiu<sup>3</sup>, Muzammal Naseer<sup>1,4,*</sup>, Naveed Akhtar<sup>5</sup>, Mubarak Shah<sup>6</sup></p>
 
 <p><sub><sup>1</sup> Khalifa University &nbsp; <sup>2</sup> Queen Mary University of London &nbsp; <sup>3</sup> The Chinese University of Hong Kong<br><sup>4</sup> University of Western Australia &nbsp; <sup>5</sup> University of Melbourne &nbsp; <sup>6</sup> University of Central Florida &nbsp; <sup>*</sup> Corresponding author</sub></p>
@@ -29,6 +31,8 @@
   <a href="#-citation">Citation</a> &nbsp;•&nbsp;
   <a href="#-license">License</a>
 </p>
+
+<p><img src="website/assets/divider.svg" alt="" width="100%" height="3"></p>
 
 </div>
 
