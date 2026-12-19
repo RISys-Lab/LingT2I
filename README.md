@@ -115,14 +115,13 @@ Many thanks to the great works in multilingual image generation, including
 If you find LingT2I useful in your research, please consider citing our paper:
 
 ```bibtex
-@misc{zhang2026limitationscrosslingualconsistencymultilingual,
-      title={On the Limitations of Cross-Lingual Consistency in Multilingual Text-to-image Generation}, 
-      author={Sicheng Zhang and Zhonghao Yan and Binzhu Xie and Shi Qiu and Muzammal Naseer and Naveed Akhtar and Mubarak Shah},
-      year={2026},
-      eprint={2608.11002},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2608.11002}, 
+@inproceedings{zhang2026lingt2i,
+  title     = {On the Limitations of Cross-Lingual Consistency in Multilingual Text-to-image Generation},
+  author    = {Zhang, Sicheng and Yan, Zhonghao and Xie, Binzhu and Qiu, Shi and Naseer, Muzammal and Akhtar, Naveed and Shah, Mubarak},
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  pages     = {14751--14760},
+  year      = {2026},
+  doi       = {10.1145/3767308.3835058}
 }
 ```
 
